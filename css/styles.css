@@ -592,7 +592,7 @@ img {
 
 .hero-polaroid {
   max-width: 340px;
-  margin: 0 auto;
+  margin: 2rem auto 0;
 }
 
 .counter-section {
