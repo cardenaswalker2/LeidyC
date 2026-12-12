@@ -1070,9 +1070,11 @@ img {
 
 .finale-declaration {
   font-family: var(--font-script);
-  font-size: clamp(2.4rem, 6vw, 3.4rem);
+  font-size: clamp(2.1rem, 5.5vw, 3.2rem);
+  line-height: 1.25;
   color: var(--wine);
   margin-bottom: 0.5rem;
+  overflow-wrap: break-word;
 }
 
 .finale-signature {
