@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Diego Armando ❤️ — Una carta de Leidy</title>
+  <meta name="description" content="Una carta de amor y recuerdos especiales preparada por Leidy para su esposo, Diego Armando.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=Great+Vibes&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Textura sutil de papel y luz cálida -->
+  <div class="paper-texture" aria-hidden="true"></div>
+  <div class="warm-glow" aria-hidden="true"></div>
+  
+  <!-- Contenedor de pétalos flotantes -->
+  <div id="petals-container" class="petals-container" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       PRIMERA PANTALLA: EL INICIO DE LA SORPRESA
+       ========================================================= -->
+  <section id="welcome-screen" class="welcome-screen" aria-label="Bienvenida">
+    <div class="welcome-content">
+      <p class="welcome-kicker fade-in-up">Para alguien que llegó a mi vida de una manera muy especial...</p>
+      
+      <div class="envelope-stage">
+        <div id="envelope" class="envelope" role="button" tabindex="0" aria-label="Abrir sobre de carta">
+          <div class="envelope-back"></div>
+          <div class="envelope-letter-preview">
+            <span class="preview-script">Mi querido Diego...</span>
+          </div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="seal-heart">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <h1 class="welcome-name fade-in-up delay-1">Diego Armando <span class="heart-accent">❤️</span></h1>
+      <p class="welcome-subtitle fade-in-up delay-2">Hay algo que llevo en el corazón y quiero que leas...</p>
+      
+      <button id="open-letter-btn" class="btn-open-letter fade-in-up delay-3" type="button">
+        ABRIR MI CARTA <span class="btn-heart">♡</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CONTENIDO PRINCIPAL (REVELADO TRAS ABRIR EL SOBRE)
+       ========================================================= -->
+  <main id="main-content" class="main-content hidden" aria-hidden="true">
+    
+    <!-- Reproductor Musical Minimalista Flotante -->
+    <aside id="music-player" class="music-player" aria-label="Reproductor de música">
+      <button id="music-toggle" class="music-toggle" type="button" aria-label="Reproducir o pausar música" aria-pressed="false">
+        <div class="vinyl-disc" id="vinyl-disc">
+          <div class="vinyl-center"></div>
+        </div>
+        <div class="music-info">
+          <span class="music-label" id="music-status">Nuestra canción</span>
+          <span class="music-action" id="music-action-text">Tocar para escuchar</span>
+        </div>
+      </button>
+      <div class="volume-control">
+        <label for="volume-slider" class="sr-only">Volumen</label>
+        <input id="volume-slider" type="range" min="0" max="1" step="0.05" value="0.6" aria-label="Control de volumen">
+      </div>
+      <audio id="bg-audio" loop preload="metadata">
+        <source src="assets/audio/cancion.mp3" type="audio/mpeg">
+      </audio>
+    </aside>
+
+    <!-- =========================================================
+         SECCIÓN 1: LA CARTA DE LEIDY PARA DIEGO
+         ========================================================= -->
+    <section id="letter-section" class="section letter-section">
+      <div class="container">
+        <article class="letter-paper reveal-on-scroll">
+          <div class="letter-ornament-top" aria-hidden="true">
+            <svg viewBox="0 0 120 24" class="ornament-svg">
+              <path d="M10 12 Q 35 2, 60 12 T 110 12" fill="none" stroke="currentColor" stroke-width="1"/>
+              <circle cx="60" cy="12" r="2.5" fill="currentColor"/>
+            </svg>
+          </div>
+
+          <header class="letter-header">
+            <h2 class="letter-title">Mi querido Diego...</h2>
+          </header>
+
+          <div class="letter-body">
+            <p class="letter-p reveal-text">
+              A veces la vida tiene una manera muy bonita de sorprendernos. Nos pone personas en el camino mucho antes de que entendamos lo importantes que pueden llegar a ser.
+            </p>
+            <p class="letter-p reveal-text">
+              Nos conocimos el <span class="highlight-date">13 de noviembre de 2019</span> y, sin imaginarlo, comenzamos una historia que durante mucho tiempo estuvo llena de amistad, momentos compartidos y una <span class="script-inline">complicidad muy especial</span>.
+            </p>
+            <p class="letter-p letter-pause reveal-text">
+              Y mira hasta dónde nos ha traído la vida...
+            </p>
+            <p class="letter-p reveal-text">
+              Después de tantos años de coincidir, el <span class="highlight-date">12 de septiembre de 2026</span> decidimos darnos esta oportunidad, abrirle la puerta a algo diferente y permitirnos descubrir lo bonito que puede ser estar juntos.
+            </p>
+            <p class="letter-p reveal-text">
+              Hace ya casi tres meses decidimos apostar por nosotros y, aunque la distancia no siempre nos lo pone fácil, hemos encontrado la manera de estar, de querernos, de acompañarnos y de apoyarnos incluso en los días en que no podemos abrazarnos.
+            </p>
+            <p class="letter-p reveal-text">
+              Hay cosas de ti que quizás no te digo todos los días, pero que valoro muchísimo.
+            </p>
+            <p class="letter-p reveal-text">
+              Me encanta la tranquilidad que me transmites, saber que estás pendiente de mí incluso en la distancia, que te guste la salsa, la complicidad que hemos construido y, especialmente, tu inteligencia y todo lo que puedo aprender de ti.
+            </p>
+            <p class="letter-p reveal-text">
+              Me gusta lo que somos, lo que estamos construyendo y la manera en que, incluso estando lejos, consigues hacerme sentir cerca.
+            </p>
+            <p class="letter-p reveal-text">
+              Te agradezco infinitamente al destino que, después de tantos años de coincidir sin tenernos de esta manera, por fin nos haya permitido encontrarnos así.
+            </p>
+            <p class="letter-p reveal-text">
+              Qué bonito que después de tanto tiempo, hoy podamos disfrutarnos, elegirnos y construir esto que tanto me gusta.
+            </p>
+            <p class="letter-p reveal-text">
+              No sé qué nos tenga preparado el futuro, pero sí sé que quiero seguir disfrutando cada momento contigo, seguir conociéndote, apoyándote, aprendiendo de ti y sumando recuerdos a esta historia tan nuestra.
+            </p>
+          </div>
+
+          <footer class="letter-footer reveal-text">
+            <p class="letter-closing">Te quiero infinitamente. <span class="heart-accent">❤️</span></p>
+            <p class="letter-signature-intro">Con todo mi amor,</p>
+            <p class="letter-signature">Leidy.</p>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 2: NUESTRA HISTORIA (DOS FECHAS IMPORTANTES)
+         ========================================================= -->
+    <section id="timeline-section" class="section timeline-section">
+      <div class="container">
+        <header class="section-header reveal-on-scroll">
+          <span class="section-eyebrow">Nuestro Camino</span>
+          <h2 class="section-title">Dos fechas, una historia muy especial</h2>
+        </header>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-line" aria-hidden="true">
+            <div class="timeline-line-progress" id="timeline-progress"></div>
+          </div>
+
+          <div class="timeline-item reveal-on-scroll">
+            <div class="timeline-marker">
+              <span class="marker-heart">♥</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">13 DE NOVIEMBRE DE 2019</span>
+              <h3 class="timeline-heading">El día que nos conocimos.</h3>
+              <p class="timeline-desc">
+                Sin saber lo que vendría después, nuestras vidas coincidieron y comenzó una amistad que con el tiempo se convertiría en algo mucho más bonito.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal-on-scroll">
+            <div class="timeline-marker">
+              <span class="marker-heart">♥</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-date">12 DE SEPTIEMBRE DE 2026</span>
+              <h3 class="timeline-heading">El día que decidimos elegirnos.</h3>
+              <p class="timeline-desc">
+                Después de tanto tiempo de amistad, nos permitimos vivir esta historia desde otra perspectiva. Una oportunidad para querernos, acompañarnos y construir algo juntos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 3: CINCO COSAS QUE ME ENCANTAN DE TI
+         ========================================================= -->
+    <section id="reasons-section" class="section reasons-section">
+      <div class="container">
+        <header class="section-header reveal-on-scroll">
+          <span class="section-eyebrow">Lo que más valoro</span>
+          <h2 class="section-title">Hay tantas cosas que me gustan de ti...</h2>
+        </header>
+
+        <div class="reasons-grid">
+          <!-- Razón 1 -->
+          <article class="reason-card reason-wide reveal-on-scroll">
+            <div class="reason-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M16 26s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12z"/>
+              </svg>
+            </div>
+            <span class="reason-number">01</span>
+            <h3 class="reason-text">La tranquilidad que me transmites.</h3>
+          </article>
+
+          <!-- Razón 2 -->
+          <article class="reason-card reveal-on-scroll">
+            <div class="reason-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M6 16c4-6 16-6 20 0"/>
+                <circle cx="8" cy="18" r="2.5"/>
+                <circle cx="24" cy="18" r="2.5"/>
+                <path d="M16 9l1.2 2.4 2.6.4-1.9 1.8.5 2.6-2.4-1.3-2.4 1.3.5-2.6-1.9-1.8 2.6-.4z"/>
+              </svg>
+            </div>
+            <span class="reason-number">02</span>
+            <h3 class="reason-text">Que estés pendiente de mí aún en la distancia.</h3>
+          </article>
+
+          <!-- Razón 3: Salsa (Vinilo) -->
+          <article class="reason-card reason-vinyl reveal-on-scroll">
+            <div class="reason-icon vinyl-illustration" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3">
+                <circle cx="20" cy="20" r="16"/>
+                <circle cx="20" cy="20" r="11" stroke-dasharray="3 2"/>
+                <circle cx="20" cy="20" r="5"/>
+                <circle cx="20" cy="20" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <span class="reason-number">03</span>
+            <h3 class="reason-text">Que te guste la salsa.</h3>
+          </article>
+
+          <!-- Razón 4 -->
+          <article class="reason-card reveal-on-scroll">
+            <div class="reason-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+                <circle cx="12" cy="16" r="6"/>
+                <circle cx="20" cy="16" r="6"/>
+              </svg>
+            </div>
+            <span class="reason-number">04</span>
+            <h3 class="reason-text">La complicidad que hemos construido.</h3>
+          </article>
+
+          <!-- Razón 5 -->
+          <article class="reason-card reason-wide reveal-on-scroll">
+            <div class="reason-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M16 4v4M16 24v4M4 16h4M24 16h4M7.5 7.5l2.8 2.8M21.7 21.7l2.8 2.8M24.5 7.5l-2.8 2.8M10.3 21.7l-2.8 2.8"/>
+                <circle cx="16" cy="16" r="4"/>
+              </svg>
+            </div>
+            <span class="reason-number">05</span>
+            <h3 class="reason-text">Tu inteligencia y todo lo que puedo aprender de ti.</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 4: NUESTRA GALERÍA DE RECUERDOS
+         ========================================================= -->
+    <section id="gallery-section" class="section gallery-section">
+      <div class="container">
+        <header class="section-header reveal-on-scroll">
+          <span class="section-eyebrow">Nuestros Instantes</span>
+          <h2 class="section-title">Pequeños momentos, grandes recuerdos.</h2>
+        </header>
+
+        <div class="gallery-collage">
+          <!-- Foto 1: Primera foto juntos -->
+          <figure class="polaroid polaroid-featured reveal-on-scroll" data-index="0">
+            <div class="polaroid-frame">
+              <img src="assets/images/Lprimera foto juntos.jpg" alt="Primera foto juntos de Leidy y Diego" loading="lazy">
+            </div>
+            <figcaption class="polaroid-caption">Y pensar que todo comenzó con una amistad...</figcaption>
+          </figure>
+
+          <!-- Foto 2 -->
+          <figure class="polaroid polaroid-tilt-left reveal-on-scroll" data-index="1">
+            <div class="polaroid-frame">
+              <img src="assets/images/L1.jpg" alt="Recuerdo de Leidy y Diego" loading="lazy">
+            </div>
+            <figcaption class="polaroid-caption">Qué bonito coincidir contigo.</figcaption>
+          </figure>
+
+          <!-- Foto 3 -->
+          <figure class="polaroid polaroid-tilt-right reveal-on-scroll" data-index="2">
+            <div class="polaroid-frame">
+              <img src="assets/images/L2.jpg" alt="Momento especial de Leidy y Diego" loading="lazy">
+            </div>
+            <figcaption class="polaroid-caption">Mi lugar favorito también puede ser una persona.</figcaption>
+          </figure>
+
+          <!-- Foto 4 -->
+          <figure class="polaroid reveal-on-scroll" data-index="3">
+            <div class="polaroid-frame">
+              <img src="assets/images/L3.jpg" alt="Sonrisas juntos" loading="lazy">
+            </div>
+            <figcaption class="polaroid-caption">Cada recuerdo contigo tiene algo especial.</figcaption>
+          </figure>
+
+          <!-- Foto 5 -->
+          <figure class="polaroid polaroid-tilt-left reveal-on-scroll" data-index="4">
+            <div class="polaroid-frame">
+              <img src="assets/images/L4.jpg" alt="Leidy y Diego juntos" loading="lazy">
+            </div>
+            <figcaption class="polaroid-caption">Contigo todo se siente más bonito.</figcaption>
+          </figure>
+
+          <!-- Foto 6 -->
+          <figure class="polaroid polaroid-tilt-right reveal-on-scroll" data-index="5">
+            <div class="polaroid-frame">
+              <img src="assets/images/L5.jpg" alt="Recuerdo especial juntos" loading="lazy">
+            </div>
+            <figcaption class="polaroid-caption">Elegirte cada día.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 5: LA DISTANCIA NO CAMBIA LO QUE SENTIMOS
+         ========================================================= -->
+    <section id="distance-section" class="section distance-section">
+      <div class="container">
+        <div class="distance-card reveal-on-scroll">
+          <div class="distance-illustration" aria-hidden="true">
+            <svg viewBox="0 0 320 80" class="distance-svg">
+              <circle cx="40" cy="40" r="6" class="dot-place"/>
+              <circle cx="40" cy="40" r="12" class="dot-halo"/>
+              <path d="M52 40 Q 160 5, 268 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 5" class="connection-arc"/>
+              <g transform="translate(160, 22)">
+                <path d="M0 6 C-3 1, -10 1, -10 7 C-10 12, 0 18, 0 18 C0 18, 10 12, 10 7 C10 1, 3 1, 0 6 Z" class="center-heart"/>
+              </g>
+              <circle cx="280" cy="40" r="6" class="dot-place"/>
+              <circle cx="280" cy="40" r="12" class="dot-halo"/>
+            </svg>
+          </div>
+
+          <h2 class="section-title">Aunque haya kilómetros de por medio...</h2>
+
+          <div class="distance-text">
+            <p>
+              Hay días en los que quisiera tenerte cerquita, poder abrazarte, mirarte a los ojos y compartir contigo esos pequeños momentos que a veces parecen tan simples, pero que significan tanto.
+            </p>
+            <p>
+              Pero también he aprendido que estar cerca no siempre significa estar en el mismo lugar. Porque incluso a la distancia hemos encontrado maneras de acompañarnos, cuidarnos y hacernos sentir presentes.
+            </p>
+            <p class="distance-highlight">
+              Y eso también es bonito. Eso también es amor.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 6: EL GRAN FINAL (UNA PROMESA DE CARIÑO)
+         ========================================================= -->
+    <section id="finale-section" class="section finale-section">
+      <div class="container">
+        <div class="finale-content reveal-on-scroll">
+          <div class="finale-photo-wrapper">
+            <img src="assets/images/Lprimera foto juntos.jpg" alt="Leidy y Diego Armando" class="finale-photo">
+            <div class="finale-photo-glow" aria-hidden="true"></div>
+          </div>
+
+          <blockquote class="finale-quote">
+            "Si tuviera que volver a coincidir contigo, me encantaría que la vida nos volviera a encontrar."
+          </blockquote>
+
+          <p class="finale-subtext">
+            Gracias por llegar a mi vida, por tu tranquilidad, por tu compañía y por permitirme construir esta historia contigo.
+          </p>
+
+          <div class="finale-heart-draw" aria-hidden="true">
+            <svg viewBox="0 0 100 90" class="drawn-heart-svg">
+              <path id="finale-heart-path" d="M50 80 C50 80, 10 55, 10 28 C10 14, 22 6, 34 6 C42 6, 48 11, 50 17 C52 11, 58 6, 66 6 C78 6, 90 14, 90 28 C90 55, 50 80, 50 80 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <p class="finale-declaration">TE QUIERO INFINITAMENTE. <span class="heart-accent">❤️</span></p>
+          <p class="finale-signature">Con amor, Leidy.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       VISOR DE FOTOGRAFÍAS (LIGHTBOX)
+       ========================================================= -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Visor de fotografías">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Cerrar visor">&times;</button>
+    <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Foto anterior">&#10094;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+    <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Siguiente foto">&#10095;</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
