@@ -1,13 +1,50 @@
 document.addEventListener('DOMContentLoaded', () => {
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Contador dinámico de días desde el 12 de septiembre de 2026
+  // Contador dinámico animado de días desde el 12 de septiembre de 2026
   const daysCounterEl = document.getElementById('days-counter');
   if (daysCounterEl) {
     const startDate = new Date('2026-09-12T00:00:00');
     const now = new Date();
-    const diffDays = Math.max(1, Math.floor((now - startDate) / (1000 * 60 * 60 * 24)));
-    daysCounterEl.textContent = diffDays.toLocaleString('es-ES');
+    const targetDays = Math.max(1, Math.floor((now - startDate) / (1000 * 60 * 60 * 24)));
+
+    if (prefersReducedMotion) {
+      daysCounterEl.textContent = targetDays.toLocaleString('es-ES');
+    } else {
+      daysCounterEl.textContent = '1';
+      let hasAnimatedCounter = false;
+
+      const counterObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting && !hasAnimatedCounter) {
+              hasAnimatedCounter = true;
+              const duration = 1600;
+              const startTime = performance.now();
+
+              function animateCount(currentTime) {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                // Ease-out cubic para que desacelere suavemente al llegar al final
+                const eased = 1 - Math.pow(1 - progress, 3);
+                const currentVal = Math.max(1, Math.round(1 + (targetDays - 1) * eased));
+                daysCounterEl.textContent = currentVal.toLocaleString('es-ES');
+
+                if (progress < 1) {
+                  requestAnimationFrame(animateCount);
+                }
+              }
+
+              requestAnimationFrame(animateCount);
+              counterObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.35 }
+      );
+
+      counterObserver.observe(daysCounterEl);
+    }
   }
 
   /* ========================================================================
