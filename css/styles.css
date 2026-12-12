@@ -14,6 +14,7 @@
 
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-script: 'Great Vibes', cursive;
+  --font-hand: 'Caveat', cursive;
   --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
   --shadow-soft: 0 12px 35px rgba(89, 72, 67, 0.08);
@@ -531,10 +532,228 @@ img {
 }
 
 /* ==========================================================================
-   SECCIÓN 1: LA CARTA DE LEIDY
+   PORTADA EDITORIAL (HERO) & CONTADOR DE DÍAS
+   ========================================================================== */
+.hero-editorial {
+  padding-top: 4.5rem;
+  padding-bottom: 3rem;
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.hero-eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 7vw, 3.8rem);
+  font-weight: 500;
+  color: var(--text-brown);
+  line-height: 1.15;
+  margin-bottom: 1.35rem;
+}
+
+.hero-name {
+  font-style: italic;
+  color: var(--wine);
+}
+
+.hero-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.wavy-svg {
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 12px;
+  color: var(--wine);
+  opacity: 0.8;
+}
+
+.hero-subtitle {
+  font-family: var(--font-hand);
+  font-size: clamp(1.35rem, 3.5vw, 1.65rem);
+  color: var(--text-muted);
+  line-height: 1.35;
+  margin-bottom: 2.5rem;
+}
+
+.hero-polaroid {
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+.counter-section {
+  padding: 2rem 0 4rem;
+}
+
+.days-counter-card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: radial-gradient(circle at top left, #3a2b28, #231917);
+  color: var(--ivory);
+  border-radius: 18px;
+  padding: 2.75rem 2rem 2.25rem;
+  text-align: center;
+  box-shadow: 0 24px 50px rgba(35, 25, 23, 0.22);
+  border: 1px solid rgba(216, 189, 149, 0.25);
+  position: relative;
+}
+
+.counter-kicker {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.26em;
+  color: var(--champagne);
+  margin-bottom: 0.5rem;
+}
+
+.counter-number {
+  font-family: var(--font-serif);
+  font-size: clamp(3.8rem, 12vw, 5.2rem);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--warm-white);
+  margin-bottom: 0.5rem;
+}
+
+.counter-label {
+  font-family: var(--font-hand);
+  font-size: 1.55rem;
+  color: var(--soft-rose);
+  margin-bottom: 1.75rem;
+}
+
+.counter-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(216, 189, 149, 0.18);
+}
+
+.counter-infinity {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  color: var(--champagne);
+}
+
+.counter-note {
+  align-self: flex-end;
+  font-family: var(--font-hand);
+  font-size: 1.2rem;
+  color: rgba(255, 249, 242, 0.72);
+}
+
+/* Encabezado numerado estilo editorial */
+.section-header-numbered {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 740px;
+  margin: 0 auto 2.25rem;
+}
+
+.section-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--champagne);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--wine);
+  flex-shrink: 0;
+  background: var(--warm-white);
+}
+
+/* ==========================================================================
+   SECCIÓN 1: LA CARTA DE LEIDY (HOJA DE CUADERNO RAYADA)
    ========================================================================== */
 .letter-section {
-  padding-top: 4rem;
+  padding-top: 2.5rem;
+}
+
+.notebook-paper {
+  position: relative;
+  max-width: 740px;
+  margin: 0 auto;
+  background-color: var(--warm-white);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 35px,
+    rgba(216, 189, 149, 0.28) 35px,
+    rgba(216, 189, 149, 0.28) 36px
+  );
+  padding: 3.25rem 1.75rem 3.5rem 2.75rem;
+  border-radius: 6px;
+  border: 1px solid rgba(216, 189, 149, 0.45);
+  box-shadow: var(--shadow-card);
+}
+
+.notebook-paper::before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: 28px;
+  width: 76px;
+  height: 22px;
+  background: rgba(232, 197, 197, 0.55);
+  transform: rotate(-2deg);
+  border-left: 1px dashed rgba(255, 255, 255, 0.6);
+  border-right: 1px dashed rgba(255, 255, 255, 0.6);
+}
+
+.notebook-paper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 1.85rem;
+  width: 1.5px;
+  background: rgba(123, 52, 69, 0.2);
+}
+
+@media (min-width: 768px) {
+  .notebook-paper {
+    padding: 4rem 4rem 4.5rem 5rem;
+  }
+
+  .notebook-paper::after {
+    left: 3.5rem;
+  }
+}
+
+.notebook-salutation {
+  font-family: var(--font-hand);
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: 600;
+  color: var(--wine);
+  margin-bottom: 1.75rem;
+}
+
+.notebook-paper .letter-body {
+  font-family: var(--font-hand);
+  font-size: clamp(1.32rem, 2.8vw, 1.52rem);
+  line-height: 1.6;
+  color: var(--text-brown);
 }
 
 .letter-paper {

@@ -9,7 +9,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=Great+Vibes&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -79,20 +79,63 @@
     </aside>
 
     <!-- =========================================================
-         SECCIÓN 1: LA CARTA DE LEIDY PARA DIEGO
+         PORTADA EDITORIAL (HERO)
+         ========================================================= -->
+    <section id="hero-section" class="section hero-editorial">
+      <div class="container">
+        <div class="hero-inner reveal-on-scroll">
+          <p class="hero-eyebrow">NUESTRA HISTORIA, GUARDADA AQUÍ</p>
+          <h1 class="hero-title">
+            Hola, <span class="hero-name">Diego.</span><br>
+            Esto es <span class="hero-underline">nuestro.<svg viewBox="0 0 180 14" class="wavy-svg" aria-hidden="true"><path d="M2 8 Q 17 2, 32 8 T 62 8 T 92 8 T 122 8 T 152 8 T 178 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+          </h1>
+          <p class="hero-subtitle">
+            sigue bajando, despacio.<br>
+            hay cosas que quería guardar para ti.
+          </p>
+
+          <figure class="hero-polaroid polaroid" data-index="0">
+            <div class="polaroid-frame">
+              <img src="assets/images/Lprimera foto juntos.jpg" alt="Leidy y Diego Armando juntos">
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTADOR DE DÍAS (TARJETA OSCURA)
+         ========================================================= -->
+    <section id="counter-section" class="section counter-section">
+      <div class="container">
+        <div class="days-counter-card reveal-on-scroll">
+          <span class="counter-kicker">LLEVAMOS</span>
+          <div class="counter-number" id="days-counter">90</div>
+          <p class="counter-label">días eligiéndonos · y contando</p>
+          <div class="counter-footer">
+            <span class="counter-infinity">∞ PARA LO QUE QUEDE</span>
+            <span class="counter-note">sí, los cuento</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECCIÓN 1: LA CARTA DE LEIDY PARA DIEGO (HOJA RAYADA)
          ========================================================= -->
     <section id="letter-section" class="section letter-section">
       <div class="container">
-        <article class="letter-paper reveal-on-scroll">
-          <div class="letter-ornament-top" aria-hidden="true">
-            <svg viewBox="0 0 120 24" class="ornament-svg">
-              <path d="M10 12 Q 35 2, 60 12 T 110 12" fill="none" stroke="currentColor" stroke-width="1"/>
-              <circle cx="60" cy="12" r="2.5" fill="currentColor"/>
-            </svg>
+        <header class="section-header-numbered reveal-on-scroll">
+          <span class="section-badge">01</span>
+          <div>
+            <span class="section-eyebrow">LO QUE NUNCA TE DIJE EN VOZ ALTA</span>
+            <h2 class="section-title">Una carta</h2>
           </div>
+        </header>
 
+        <article class="notebook-paper reveal-on-scroll">
           <header class="letter-header">
-            <h2 class="letter-title">Mi querido Diego...</h2>
+            <h3 class="notebook-salutation">Mi querido Diego,</h3>
           </header>
 
           <div class="letter-body">
@@ -145,9 +188,12 @@
          ========================================================= -->
     <section id="timeline-section" class="section timeline-section">
       <div class="container">
-        <header class="section-header reveal-on-scroll">
-          <span class="section-eyebrow">Nuestro Camino</span>
-          <h2 class="section-title">Dos fechas, una historia muy especial</h2>
+        <header class="section-header-numbered reveal-on-scroll">
+          <span class="section-badge">02</span>
+          <div>
+            <span class="section-eyebrow">Nuestro Camino</span>
+            <h2 class="section-title">Dos fechas, una historia muy especial</h2>
+          </div>
         </header>
 
         <div class="timeline-wrapper">

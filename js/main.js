@@ -1,6 +1,15 @@
 document.addEventListener('DOMContentLoaded', () => {
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Contador dinámico de días desde el 12 de septiembre de 2026
+  const daysCounterEl = document.getElementById('days-counter');
+  if (daysCounterEl) {
+    const startDate = new Date('2026-09-12T00:00:00');
+    const now = new Date();
+    const diffDays = Math.max(1, Math.floor((now - startDate) / (1000 * 60 * 60 * 24)));
+    daysCounterEl.textContent = diffDays.toLocaleString('es-ES');
+  }
+
   /* ========================================================================
      1. PÉTALOS FLOTANTES SUTILES
      ======================================================================== */
