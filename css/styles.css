@@ -327,17 +327,17 @@ img {
 }
 
 .btn-open-letter {
-  background-color: var(--wine);
+  background: linear-gradient(135deg, var(--wine), #923f53);
   color: var(--warm-white);
-  border: 1px solid var(--wine);
-  padding: 0.95rem 2.2rem;
+  border: 1px solid rgba(216, 189, 149, 0.45);
+  padding: 1rem 2.35rem;
   border-radius: 999px;
   font-family: var(--font-sans);
   font-size: 0.88rem;
   font-weight: 500;
   letter-spacing: 0.14em;
   cursor: pointer;
-  box-shadow: 0 10px 25px rgba(123, 52, 69, 0.25);
+  box-shadow: 0 12px 28px rgba(123, 52, 69, 0.28);
   transition: all 0.35s var(--transition-smooth);
 }
 
@@ -1149,6 +1149,38 @@ img {
   right: 1rem;
   top: 50%;
   transform: translateY(-50%);
+}
+
+/* ==========================================================================
+   AJUSTES RESPONSIVOS MÓVIL
+   ========================================================================== */
+@media (max-width: 480px) {
+  .section {
+    padding: 4rem 0;
+  }
+
+  .letter-paper {
+    padding: 2.25rem 1.35rem;
+  }
+
+  .music-player {
+    bottom: 0.9rem;
+    right: 0.9rem;
+    padding: 0.38rem 0.75rem 0.38rem 0.42rem;
+  }
+
+  .vinyl-disc {
+    width: 32px;
+    height: 32px;
+  }
+
+  .lightbox-prev {
+    left: 0.25rem;
+  }
+
+  .lightbox-next {
+    right: 0.25rem;
+  }
 }
 
 /* ==========================================================================
